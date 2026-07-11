@@ -8,8 +8,9 @@ chrome-extenstion/
 |   ├── icon-32.png
 |   ├── icon-48.png
 |   └── icon-128.png
-└── scripts/
-    └── content.js
+├── background.js
+├── content.js
+└── focus-mode.css
 ```
 
 1. manifest.json
@@ -25,3 +26,5 @@ chrome-extenstion/
 3. 콘텐츠 스크립트
     - matches: 콘텐츠 스크립트를 삽입할 사이트 식별
     - `<scheme>://<host><path>`
+4. 백그라운드 스크립트
+    - 서비스 워커
