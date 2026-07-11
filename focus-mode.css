@@ -2,8 +2,8 @@
 .focus-mode #comments, /* 영상 시청 - 댓글 제거 */
 .focus-mode #logo, /* 영상 시청 - 홈 화면 이동 방지 */
 .focus-mode grid-shelf-view-model, /* 홈 화면 - 쇼츠 추천 제거 */
-.focus-mode ytd-ad-slot-renderer, /* 검색 화면 - 광고 항목 제거 */
-.focus-mode ytd-rich-shelf-renderer, /* 홈 화면 - 광고 항목 제거 */
+.focus-mode ytd-rich-item-renderer:has(ytd-ad-slot-renderer), /* 홈, 검색 화면 - 광고 항목 제거 */
+.focus-mode ytd-rich-shelf-renderer, /* 까먹음 광고였던 걸로 기억 */
 .focus-mode ytd-mini-guide-entry-renderer:has(a[href="/"], a[href="/shorts/"], a[title="Shorts"]), /* 닫힌 측면 패널 - 홈, 쇼츠 버튼 제거 */
 .focus-mode ytd-guide-entry-renderer:has(a[href="/"], a[href="/shorts/"], a[title="Shorts"]), /* 열린 측면 패널 - 홈, 쇼츠 버튼 제거 */
 .focus-mode yt-tab-shape[tab-title="Shorts"], /* 유튜버 채널 화면 - 쇼츠 탭 제거 */
