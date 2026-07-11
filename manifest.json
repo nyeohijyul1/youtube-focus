@@ -34,6 +34,10 @@
       "js": ["content.js"],
       "css": ["focus-mode.css"],
       "matches": ["https://www.youtube.com/*"]
+    },
+    {
+      "js": ["content2.js"],
+      "matches": ["https://www.youtube.com/shorts/*"]
     }
   ],
   "host_permissions": [

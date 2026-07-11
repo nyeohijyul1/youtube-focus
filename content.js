@@ -17,3 +17,11 @@ chrome.runtime.onMessage.addListener((message) => {
         update(message.enabled);
     }
 });
+
+if (location.pathname.endsWith("/shorts")) {
+    // history.back();
+
+    let index = location.pathname.indexOf("/shorts");
+    // history.pushState(null, null, location.pathname.slice(null, index))
+    location.href='https://www.youtube.com' + location.pathname.slice(null, index);
+}

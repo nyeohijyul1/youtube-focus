@@ -3,6 +3,12 @@
 .focus-mode #logo,
 .focus-mode grid-shelf-view-model,
 .focus-mode ytd-ad-slot-renderer,
-.focus-mode ytd-rich-shelf-renderer {
+.focus-mode ytd-rich-shelf-renderer,
+.focus-mode ytd-mini-guide-entry-renderer:nth-child(2),
+.focus-mode yt-tab-shape[tab-title="Shorts"],
+.focus-mode ytd-item-section-renderer:has(ytd-reel-shelf-renderer),
+.focus-mode reel-action-bar-view-model > button-view-model:nth-child(2),
+.focus-mode .navigation-container,
+.focus-mode ytd-guide-entry-renderer:has(a[title="Shorts"]) {
   display: none !important;
 }
