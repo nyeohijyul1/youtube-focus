@@ -1,4 +1,5 @@
 .focus-mode #secondary, /* 영상 시청 - 추천 동영상 제거 */
+.focus-mode #related, /* 영상 시청 - 추천 동영상 제거 */
 .focus-mode #comments, /* 영상 시청 - 댓글 제거 */
 .focus-mode #logo, /* 영상 시청 - 홈 화면 이동 방지 */
 .focus-mode grid-shelf-view-model, /* 홈 화면 - 쇼츠 추천 제거 */
